@@ -114,3 +114,7 @@ trivy image --severity CRITICAL,HIGH cloud-microservice:local
 
 ## 📄 License
 Licensed under the [MIT License](LICENSE).
+
+## Operations & Runbook
+
+See [docs/RUNBOOK.md](docs/RUNBOOK.md) for deployment, validation, and troubleshooting procedures.
